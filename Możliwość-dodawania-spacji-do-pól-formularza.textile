@@ -1,0 +1,43 @@
+**TYTUŁ:**
+Możliwość dodawania spacji do pól formularza
+
+***
+
+**ŚRODOWISKO:**
+System Windows 10 Pro
+Przeglądarka Opera Wersja:77.0.4054.277
+
+**PRIORYTET:**
+P2
+
+**WAŻNOŚĆ:**
+S5
+
+**WARUNEK WSTĘPNY:**
+Otwarta strona z formularzem oraz pola formularza wypełnione (Dane testowe)
+
+**DANE TESTOWE:**
+Imię: {   Zenek   ;Zenek   ;   Zenek; Ze   nek;}
+Nazwisko: {   Ogórek   ; Ogórek   ;   Ogórek; Og   órek;}
+E-mail: {   sa@wp.pl   ; sa@wp.pl   ;    sa@wp.pl; sa@wp.pl;}
+Telefon: {   500500500   ; 500500500   ;    500500500; 50050   0500;}
+Pesel: {   55050304369   ; 55050304369   ;    55050304369; 55050   304369:}
+Numer i seria dowodu osobistego: {   YJV305233   ; YJV305233   ;    YJV305233; YJV30   5233;}
+Data urodzenia: {   2021-07-01   ; 2021-07-01   ;    2021-07-01; 2021-0   7-01;}
+
+**KROKI:**
+1. Przejdź na stronę formularza https://app.bluealert.pl/ba/form/formularz-testowy
+2. Wypełnij pola formularza (Dana testowe)
+3. Kliknij przycisk "Dalej"
+
+**AKTUALNY REZULTAT:**
+W polach: Imię, Nazwisko, Numer i seria dowodu osobistego, można dodać spacje przed, po oraz rozdzielić spacjami wpisywaną wartość.
+Pola oznaczane są na zielono co oznacza, że tak podana wartość jest prawidłowa.
+
+**OCZEKIWANY REZULTAT:**
+Dodanie automatycznego usuwania spacji przed jak i po wpisywanej wartości.
+
+**ZRZUTY EKRANU:**
+Brak
+
+**UWAGI:**
