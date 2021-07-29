@@ -31,8 +31,8 @@ Data urodzenia: 2021-07-01
 3. Kliknij przycisk "Dalej"
 
 **AKTUALNY REZULTAT:**
-Wpisanie adresu email składającego się z 255 znaków lub więcej w pole formularza "E-mail" powoduje błąd aplikacji (500 Internal Server Error).
 W polu E-mail pojawia się zielona ikona świadcząca o tym, że pole jest poprawnie wypełnione.
+Wpisanie adresu email składającego się z 255 znaków lub więcej w pole formularza "E-mail" powoduje błąd aplikacji (500 Internal Server Error).
 
 **OCZEKIWANY REZULTAT:**
 Dodanie walidacji pola "E-mail". Pod polem E-mail pojawia się komunikat informujący, że wpisany adres e-mail jest zbyt długi oraz informacja o maksymalnej dozwolonej ilości znaków dla tego pola.
