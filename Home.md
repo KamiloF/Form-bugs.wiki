@@ -9,7 +9,7 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 1. [Ikona kalendarza w polu “Data urodzenia” bez możliwości kliknięcia](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Ikona-kalendarza-w-polu-“Data-urodzenia”-bez-możliwości-kliknięcia)
 2. [Nieprawidłowa treść komunikatu informacyjnego przy polu “PESEL” formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Nieprawidłowa-treść-komunikatu-informacyjnego-przy-polu-“PESEL”-formularza)
 3. [Brak limitu znaków pola "E mail"](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-limitu-znaków-pola-"E-mail")
-4. [Brak walidacji pola "Imię"](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-walidacji-pola-"Imię")
+4. [Brak walidacji pól: Imię, Nazwisko](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-walidacji-pól:-Imię,-Nazwisko)
 5. [Możliwość dodawania spacji do pól formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Możliwość-dodawania-spacji-do-pól-formularza)
 6. [Brak podpowiedzi o formacie wprowadzanych danych w polach formularza (placeholder)](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-podpowiedzi-o-formacie-wprowadzanych-danych-w-polach-formularza-(placeholder))
 7. [Brak walidacji między polami "Data urodzenia" oraz PESEL](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-walidacji-między-polami-"Data-urodzenia"-oraz-PESEL)
