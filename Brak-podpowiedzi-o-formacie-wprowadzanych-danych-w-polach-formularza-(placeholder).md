@@ -25,7 +25,7 @@ Brak
 
 **AKTUALNY REZULTAT:**
 Brak informacji o poprawnym formacie wprowadzenia danych. Użytkownik dowiaduje się o nim dopiero po błędnym wpisaniu w przypadku pola Telefon.
-W polu "Numer i seria dowodu osobistego" brak informacji o tym wprowadzić dane (oddzielić spacją serię i numer dowodu osobistego czy wpisać ciągiem).
+W polu "Numer i seria dowodu osobistego" brak informacji o tym wprowadzić dane (oddzielić spacją serię i numer dowodu osobistego czy wpisać ciągiem, seria małymi czy dużymi literami).
 
 **OCZEKIWANY REZULTAT:**
 Dodanie atrybutu "placeholder" w polach: Telefon, Numer i seria dowodu osobistego.
