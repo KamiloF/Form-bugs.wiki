@@ -42,7 +42,8 @@ Ad. 6. W pozycji Imię wyświetlana jest wartość z pola Nazwisko, a w pozycji 
 W pozycji Imię wyświetlane jest imię, a w pozycji Nazwisko wyświetlane jest nazwisko.
 
 **ZRZUTY EKRANU:**
-Brak
+
+"Zamiana wartości":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/600d1bba8ab353e587067459d39574944877a58d/images/Zamiana%20warto%C5%9Bci.JPG
 
 **UWAGI:**
 Brak
