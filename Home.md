@@ -23,7 +23,7 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 15. [Podziękowanie za złożenie wniosku w nieodpowiednim miejscu, wprowadza chaos w stylistyce podsumowania danych formularza oraz literówka](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Podziękowanie-za-złożenie-wniosku-w-nieodpowiednim-miejscu,-wprowadza-chaos-w-stylistyce-podsumowania-danych-formularza-oraz-literówka)
 16. [Imię w miejscu nazwiska, a nazwisko w miejscu imienia w podsumowaniu danych formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Imię-w-miejscu-nazwiska,-a-nazwisko-w-miejscu-imienia-w-podsumowaniu-danych-formularza)
 17. [W podsumowaniu danych formularza pozycja nazywa się “Phone” zamiast “Telefon”](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/W-podsumowaniu-danych-formularza-pozycja-nazywa-się-"Phone"-zamiast-"Telefon")
-18. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
+18. [Brak wartości w pozycji “Numer i serial dowodu osobistego” oraz literówka](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-wartości-w-pozycji-"Numer-i-serial-dowodu-osobistego"-oraz-literówka)
 19. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 20. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 
