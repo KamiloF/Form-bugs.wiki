@@ -33,8 +33,8 @@ Pasek postępu wypełnienia formularza nie odzwierciedla aktualnego postępu uko
 Pasek postępu wypełnienia formularza odzwierciedla aktualne postęp ukończenia wypełnienia formularza oraz pokazuje 100% ukończenia przy podsumowaniu.
 
 **ZRZUTY EKRANU:**
-[[/images/Progress bar step 1.JPG|ALT TEXT]]
-![1](images/Progress bar step 1.JPG)
+[Progress bar step 1.JPG](https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/f9eed41301cdf9418f58bf0fca18fd467bf22d1e/images/Progress%20bar%20step%201.JPG)
+[Progress bar step 3.JPG](https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/f9eed41301cdf9418f58bf0fca18fd467bf22d1e/images/Progress%20bar%20step%203.JPG)
 
 **UWAGI:**
 Brak
