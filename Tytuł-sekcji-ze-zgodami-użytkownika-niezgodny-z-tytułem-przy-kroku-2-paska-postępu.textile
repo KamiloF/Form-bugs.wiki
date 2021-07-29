@@ -33,7 +33,7 @@ Tytuł sekcji ze zgodami użytkownika zgodny z tytułem przy kroku 2 paska post�
 
 **ZRZUTY EKRANU:**
 
-[Tytuł sekcji ze zgodami użytkownika](https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/f83c6f1dd3c9a5d9937993aa6aa7976db044fabd/images/Tytu%C5%82%20sekcji%20ze%20zgodami%20u%C5%BCytkownika.JPG)
+"Tytuł sekcji ze zgodami użytkownika":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/f83c6f1dd3c9a5d9937993aa6aa7976db044fabd/images/Tytu%C5%82%20sekcji%20ze%20zgodami%20u%C5%BCytkownika.JPG
 
 **UWAGI:**
 Brak
