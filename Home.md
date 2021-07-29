@@ -1,3 +1,6 @@
+Link do strony z formularzem:
+https://app.bluealert.pl/ba/form/formularz-testowy
+
 ### Linkowana lista błędów:
 1. [Bug 1](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-1)
 2. [Bug 2](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-2)
