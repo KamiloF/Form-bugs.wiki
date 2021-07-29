@@ -34,6 +34,7 @@ Pasek postępu wypełnienia formularza odzwierciedla aktualne postęp ukończeni
 
 **ZRZUTY EKRANU:**
 [Progress bar step 1.JPG](https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/f9eed41301cdf9418f58bf0fca18fd467bf22d1e/images/Progress%20bar%20step%201.JPG)
+
 [Progress bar step 3.JPG](https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/f9eed41301cdf9418f58bf0fca18fd467bf22d1e/images/Progress%20bar%20step%203.JPG)
 
 **UWAGI:**
