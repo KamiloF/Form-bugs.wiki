@@ -1,20 +1,44 @@
-TYTUŁ:
+**TYTUŁ:**
+Błąd aplikacji przy wpisaniu adresu email składającego się z 255 znaków i więcej
 
 ***
 
-ŚRODOWISKO:
-PRIORYTET:
-POWTARZALNOŚĆ:
+**ŚRODOWISKO:**
+System Windows 10 Pro
+Przeglądarka Opera Wersja:77.0.4054.277
 
-WARUNEK WSTĘPNY:
-DANE TESTOWE:
+**PRIORYTET:**
+P4
 
-KROKI:
+**WAŻNOŚĆ:**
+S5
 
-AKTUALNY REZULTAT:
+**WARUNEK WSTĘPNY:**
+Otwarta strona z formularzem oraz pola formularza wypełnione (Dane testowe)
 
-OCZEKIWANY REZULTAT:
+**DANE TESTOWE:**
+Imię: Zenek
+Nazwisko: Ogórek
+E-mail: sdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsgfghghghgfhgfhfg@wp.pl
+Telefon: 500500500
+Pesel: 59021635371
+Numer i seria dowodu osobistego
+Data urodzenia: 2021-07-01
 
-ZRZUTY EKRANU:
+**KROKI:**
+1. Przejdź na stronę formularza https://app.bluealert.pl/ba/form/formularz-testowy
+2. Wypełnij pola formularza (Dana testowe)
+3. Kliknij przycisk "Dalej"
 
-UWAGI:
+**AKTUALNY REZULTAT:**
+Wpisanie adresu email składającego się z 255 znaków lub więcej w pole formularza "E-mail" powoduje błąd aplikacji (500 Internal Server Error).
+W polu E-mail pojawia się zielona ikona świadcząca o tym, że pole jest poprawnie wypełnione.
+
+**OCZEKIWANY REZULTAT:**
+Pod polem E-mail pojawia się komunikat informujący, że wpisany adres e-mail jest zbyt długi oraz informacja o maksymalnej dozwolonej ilości znaków dla tego pola.
+
+**ZRZUTY EKRANU:**
+Brak
+
+**UWAGI:**
+Treść komunikatu do uzgodnienia z osobą decyzyjną.
