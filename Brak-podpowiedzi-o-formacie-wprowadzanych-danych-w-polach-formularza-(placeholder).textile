@@ -20,7 +20,7 @@ Otwarta strona z formularzem
 Brak
 
 **KROKI:**
-1. Przejdź na stronę formularza https://app.bluealert.pl/ba/form/formularz-testowy
+1. Przejdź na stronę formularza "Formularz testowy":https://app.bluealert.pl/ba/form/formularz-testowy
 2. Przyjrzyj się polom: Telefon, Numer i seria dowodu osobistego
 
 **AKTUALNY REZULTAT:**
