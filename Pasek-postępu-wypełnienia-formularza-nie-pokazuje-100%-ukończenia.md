@@ -34,6 +34,7 @@ Pasek postępu wypełnienia formularza odzwierciedla aktualne postęp ukończeni
 
 **ZRZUTY EKRANU:**
 [[/images/Progress bar step 1.JPG|ALT TEXT]]
+![1](images/Progress bar step 1.JPG)
 
 **UWAGI:**
 Brak
