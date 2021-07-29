@@ -1,20 +1,36 @@
-TYTUŁ:
+**TYTUŁ:**
+Ikona kalendarza w polu "Data urodzenia" bez możliwości kliknięcia w nią
 
 ***
 
-ŚRODOWISKO:
-PRIORYTET:
-POWTARZALNOŚĆ:
+**ŚRODOWISKO:**
+System Windows 10 Pro
+Przeglądarka Opera Wersja:77.0.4054.277
 
-WARUNEK WSTĘPNY:
-DANE TESTOWE:
+**PRIORYTET:**
+P4
 
-KROKI:
+**WAŻNOŚĆ:**
+S5
 
-AKTUALNY REZULTAT:
+**WARUNEK WSTĘPNY:**
+Otwarta strona z formularzem
 
-OCZEKIWANY REZULTAT:
+**DANE TESTOWE:**
+Brak
 
-ZRZUTY EKRANU:
+**KROKI:**
+1. Przejdź na stronę formularza https://app.bluealert.pl/ba/form/formularz-testowy
+2. Kliknij w ikonę kalendarza znajdującą się po prawej stronie pola "Data urodzenia"
 
-UWAGI:
+**AKTUALNY REZULTAT:**
+Nie wyświetla się okienko kalendarza
+
+**OCZEKIWANY REZULTAT:**
+Wyświetla się okienko kalendarza tak samo jak przy kliknięciu w samo pole "Data urodzenia"
+
+**ZRZUTY EKRANU:**
+Brak
+
+**UWAGI:**
+Brak
