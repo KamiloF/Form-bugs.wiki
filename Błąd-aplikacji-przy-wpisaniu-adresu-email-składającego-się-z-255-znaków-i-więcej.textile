@@ -35,7 +35,7 @@ Wpisanie adresu email składającego się z 255 znaków lub więcej w pole formu
 W polu E-mail pojawia się zielona ikona świadcząca o tym, że pole jest poprawnie wypełnione.
 
 **OCZEKIWANY REZULTAT:**
-Pod polem E-mail pojawia się komunikat informujący, że wpisany adres e-mail jest zbyt długi oraz informacja o maksymalnej dozwolonej ilości znaków dla tego pola.
+Dodanie walidacji pola "E-mail". Pod polem E-mail pojawia się komunikat informujący, że wpisany adres e-mail jest zbyt długi oraz informacja o maksymalnej dozwolonej ilości znaków dla tego pola.
 
 **ZRZUTY EKRANU:**
 Brak
