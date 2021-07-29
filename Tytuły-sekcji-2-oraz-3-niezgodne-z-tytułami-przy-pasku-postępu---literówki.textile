@@ -28,10 +28,12 @@ Brak
 6. Przyjrzyj się tytułowi sekcji z podsumowaniem danych oraz tytułowi przy kroku 3 paska postępu
 
 **AKTUALNY REZULTAT:**
-Tytuły sekcji ze zgodami użytkownika oraz z podsumowaniem danych niezgodne z tytułami przy pasku postępu.
+Ad. 4. Tytuł sekcji ze zgodami użytkownika niezgodny z tytułem przy pasku postępu. Tytuł przy pasku postępu zawiera literówkę "Zgody użykownika".
+Ad. 6. Tytuł sekcji z podsumowaniem danych niezgodny z tytułem przy pasku postępu. Tytuł sekcji zawiera literówkę "Podsowanie danych".
 
 **OCZEKIWANY REZULTAT:**
-Tytuły sekcji ze zgodami użytkownika oraz z podsumowaniem danych zgodne z tytułami przy pasku postępu.
+Ad. 4. Tytuł sekcji ze zgodami użytkownika zgodny z tytułem przy pasku postępu.
+Ad. 6. Tytuł sekcji z podsumowaniem danych zgodny z tytułem przy pasku postępu.
 
 **ZRZUTY EKRANU:**
 
