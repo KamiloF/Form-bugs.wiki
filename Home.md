@@ -1,1 +1,1 @@
-[[BUG 1][Wiki/BUG 1.md]]
+[BUG 1]{Wiki/BUG-1}
