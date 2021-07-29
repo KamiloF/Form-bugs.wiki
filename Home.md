@@ -18,7 +18,7 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 10. [Tytuł sekcji ze zgodami użytkownika niezgodny z tytułem przy kroku 2 paska postępu](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Tytuł-sekcji-ze-zgodami-użytkownika-niezgodny-z-tytułem-przy-kroku-2-paska-postępu)
 11. [Brak oznaczenia wymagalności zaznaczenia pierwszej zgody](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-oznaczenia-wymagalności-zaznaczenia-pierwszej-zgody)
 12. [Lorem ipsum zamiast prawidłowej treści zgód formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Lorem-ipsum-zamiast-prawidłowej-treści-zgód-formularza)
-13. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
+13. [Brak możliwości powrotu do poprzedniej sekcji formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-możliwości-powrotu-do-poprzedniej-sekcji-formularza)
 14. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 15. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 
