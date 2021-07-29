@@ -42,7 +42,8 @@ Ad. 6. Brak wartości w pozycji "Numer i serial dowodu osobistego". Literówka w
 Ad. 6. W pozycji "Numer i seria dowodu osobistego" wyświetlana jest wartość podana w sekcji pierwszej formularza.
 
 **ZRZUTY EKRANU:**
-Brak
+
+"Brak wartości w pozycji Numer i seria dowodu osobistego":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/d07e0b821a0ca13d5b3b5c1610aae9a5d017e75c/images/Brak%20warto%C5%9Bci%20w%20pozycji%20Numer%20i%20serial%20dowodu%20osobistego%20oraz%20liter%C3%B3wka.JPG
 
 **UWAGI:**
 Brak
