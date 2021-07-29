@@ -2,6 +2,9 @@ Link do strony z formularzem:
 
 https://app.bluealert.pl/ba/form/formularz-testowy
 
+INFORMACJE:
+Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzielonych średnikami. Należy przetestować każdą podaną możliwość.
+
 ### Linkowana lista błędów:
 1. [Ikona kalendarza w polu “Data urodzenia” bez możliwości kliknięcia](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Ikona-kalendarza-w-polu-“Data-urodzenia”-bez-możliwości-kliknięcia)
 2. [Nieprawidłowa treść komunikatu informacyjnego przy polu “PESEL” formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Nieprawidłowa-treść-komunikatu-informacyjnego-przy-polu-“PESEL”-formularza)
