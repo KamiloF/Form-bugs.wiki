@@ -24,5 +24,4 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 
 UWAGI:
 Dostęp do bazy danych, gdzie zapisywane są informację przesłane formularzem pozwoliłby między innymi na sprawdzenie:
-- czy usuwane są puste spacje dodane do pól formularza
 - czy jest możliwość zapisania duplikatu np. numeru PESEL
