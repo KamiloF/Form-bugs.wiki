@@ -1,5 +1,5 @@
 **TYTUŁ:**
-Brak walidacji pola "Imię" - Błąd aplikacji przy imienia składającego się z 1000 znaków i więcej
+Brak walidacji pola "Imię"
 
 ***
 
