@@ -1,0 +1,48 @@
+**TYTUŁ:**
+Brak walidacji pól: Imię, Nazwisko
+
+***
+
+**ŚRODOWISKO:**
+System Windows 10 Pro
+Przeglądarka Opera Wersja:77.0.4054.277
+
+**PRIORYTET:**
+P2
+
+**WAŻNOŚĆ:**
+S5
+
+**WARUNEK WSTĘPNY:**
+Otwarta strona z formularzem
+
+**DANE TESTOWE:**
+<pre>
+Imię: {1; a; (znak/znaki specjalne); ghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghdfgdghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjd;}
+Nazwisko: {1; a; (znak/znaki specjalne); ghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdghjdghghdjdghjdhjdghjdggghdddsghjdgggf;}
+E-mail: sa@wp.pl
+Telefon: 500500500
+Pesel: 55050304369
+Numer i seria dowodu osobistego: YJV305233
+Data urodzenia: 2021-07-01
+</pre>
+
+**KROKI:**
+1. Przejdź na stronę formularza https://app.bluealert.pl/ba/form/formularz-testowy
+2. Wypełnij pola formularza (Dana testowe)
+3. Kliknij przycisk "Dalej"
+
+**AKTUALNY REZULTAT:**
+Brak walidacji pól: Imię, Nazwisko.
+W pola: Imię, Nazwisko, można wpisać znaki specjalne, cyfry albo tylko jeden znak.
+Wpisanie imienia składającego się z 1000 znaków lub więcej w pole formularza "Imię" powoduje błąd aplikacji (500 Internal Server Error).
+Wpisanie nazwiska składającego się z 513 znaków lub więcej w pole formularza "Nazwisko" powoduje błąd aplikacji (500 Internal Server Error).
+
+**OCZEKIWANY REZULTAT:**
+Dodanie walidacji pól: Imię, Nazwisko. W przypadku wpisania imienia składającego się ze zbyt dużej lub zbyt małej ilości znaków, pod polem pojawia się komunikat informujący, że wpisane imię jest zbyt długie lub zbyt krótkie oraz informacja o minimalnej oraz maksymalnej dozwolonej ilości znaków dla tego pola.
+
+**ZRZUTY EKRANU:**
+Brak
+
+**UWAGI:**
+Treść komunikatu oraz limit długości do uzgodnienia z osobą decyzyjną.
