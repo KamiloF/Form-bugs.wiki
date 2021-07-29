@@ -40,7 +40,7 @@ Wpisanie imienia składającego się z 1000 znaków lub więcej w pole formularz
 Wpisanie nazwiska składającego się z 513 znaków lub więcej w pole formularza "Nazwisko" powoduje błąd aplikacji (500 Internal Server Error).
 
 **OCZEKIWANY REZULTAT:**
-Dodanie walidacji pól: Imię i Nazwisko, uwzględniając możliwość wystąpienia nazwisk typu: O'Hara, Ptaszyn-Wróblewski, Sip Sipowicz. 
+Dodanie walidacji pól: Imię i Nazwisko, uwzględniając możliwość wystąpienia nazwisk typu: O'Hara, Ptaszyn-Wróblewski, Sip Sipowicz, de la Cruz. 
 Dodanie limitu minimalnej/maksymalnej ilości znaków jakie można wpisać w pola: Imię, Nazwisko oraz wyświetlenie informacji o minimalnej oraz maksymalnej dozwolonej ilości znaków dla tego pola.
 
 **ZRZUTY EKRANU:**
