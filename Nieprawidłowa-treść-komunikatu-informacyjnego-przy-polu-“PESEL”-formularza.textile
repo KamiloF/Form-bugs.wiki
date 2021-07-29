@@ -30,7 +30,7 @@ Wyświetla się okienko z komunikatem informacyjnym "Numer i serię dowodu osobi
 Wyświetla się okienko z komunikatem informacyjnym "Numer PESEL znajdziesz na odwrocie dowody osobistego"
 
 **ZRZUTY EKRANU:**
-Brak
+"Komunikat":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/3b3600cded623bd5810a203c2e1626b5e5b78253/images/Komunikat%20PESEL.jpg
 
 **UWAGI:**
 Brak
