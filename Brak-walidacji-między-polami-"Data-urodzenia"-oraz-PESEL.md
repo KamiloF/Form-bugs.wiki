@@ -35,7 +35,7 @@ Data urodzenia: 2021-07-01
 Pierwsze 6 cyfr numeru PESEL są datą urodzenia (RR-MM-DD). Brak sprawdzania czy zgadzają się one z wprowadzoną datą urodzenia.
 
 **OCZEKIWANY REZULTAT:**
-Pierwsze 6 cyfr numeru PESEL (RR-MM-DD) zgadzają się z datą urodzenia wprowadzoną w pole "Data urodzenia".
+Pierwsze 6 cyfr numeru PESEL (RR-MM-DD) zgadzają się z datą urodzenia wprowadzoną w pole "Data urodzenia". Dodanie informacji o niepoprawności numeru PESEL oraz "Daty urodzenia" w przypadku niezgodności.
 
 **ZRZUTY EKRANU:**
 Brak
