@@ -22,7 +22,7 @@ Nazwisko: Ogórek
 E-mail: sdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsgfghghghgfhgfhfg@wp.pl
 Telefon: 500500500
 Pesel: 59021635371
-Numer i seria dowodu osobistego
+Numer i seria dowodu osobistego: YJV305233
 Data urodzenia: 2021-07-01
 
 **KROKI:**
