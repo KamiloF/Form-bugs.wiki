@@ -1,5 +1,5 @@
 **TYTUŁ:**
-Brak walidacji adresu e-mail - Błąd aplikacji przy wpisaniu adresu email składającego się z 255 znaków i więcej
+Brak walidacji pola "E mail"
 
 ***
 
