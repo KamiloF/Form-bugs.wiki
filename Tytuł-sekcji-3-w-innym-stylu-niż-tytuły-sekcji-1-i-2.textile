@@ -42,7 +42,12 @@ Ad. 6. W tytule sekcji 3 użyty jest mniejszy rozmiar czcionki niż w poprzednic
 W tytule sekcji 3 użyta jest taki sam rozmiar czcionki jak w poprzednich sekcjach.
 
 **ZRZUTY EKRANU:**
-Brak
+
+"Tytuł sekcji 1":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/a2a9d2ac7da9c2407fee49337fc3afb432a1396a/images/Tytu%C5%82%20sekcji%201.JPG
+
+"Tytuł sekcji 2":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/a2a9d2ac7da9c2407fee49337fc3afb432a1396a/images/Tytu%C5%82%20sekcji%202.JPG
+
+"Tytuł sekcji 3":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/a2a9d2ac7da9c2407fee49337fc3afb432a1396a/images/Tytu%C5%82%20sekcji%203.JPG
 
 **UWAGI:**
 Brak
