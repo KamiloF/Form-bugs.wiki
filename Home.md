@@ -13,7 +13,7 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 5. [Możliwość dodawania spacji do pól formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Możliwość-dodawania-spacji-do-pól-formularza)
 6. [Brak podpowiedzi o formacie wprowadzanych danych w polach formularza (placeholder)](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-podpowiedzi-o-formacie-wprowadzanych-danych-w-polach-formularza-(placeholder))
 7. [Brak walidacji między polami "Data urodzenia" oraz PESEL](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-walidacji-między-polami-"Data-urodzenia"-oraz-PESEL)
-8. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
+8. [Brak sprawdzania poprawności numeru telefonu w formularzu](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-sprawdzania-poprawności-numeru-telefonu-w-formularzu)
 9. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 10. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 11. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
