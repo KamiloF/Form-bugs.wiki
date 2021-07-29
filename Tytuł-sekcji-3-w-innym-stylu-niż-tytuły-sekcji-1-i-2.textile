@@ -39,7 +39,7 @@ Data urodzenia: 2021-07-01
 Ad. 6. W tytule sekcji 3 użyty jest mniejszy rozmiar czcionki niż w poprzednich sekcjach.
 
 **OCZEKIWANY REZULTAT:**
-W tytule sekcji 3 użyta jest taki sam rozmiar czcionki jak w poprzednich sekcjach.
+Ad. 6. W tytule sekcji 3 użyta jest taki sam rozmiar czcionki jak w poprzednich sekcjach.
 
 **ZRZUTY EKRANU:**
 
