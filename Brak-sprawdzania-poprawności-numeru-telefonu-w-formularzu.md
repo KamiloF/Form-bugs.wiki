@@ -35,7 +35,7 @@ Data urodzenia: 2021-07-01
 Możliwość wprowadzenia numeru telefonu w nieobsługiwanym zakresie numeracji (pierwsze 3-5 cyfr).
 
 **OCZEKIWANY REZULTAT:**
-Możliwość wprowadzenia numeru telefonu tylko w obsługiwanym zakresie numeracji.
+Możliwość wprowadzenia numeru telefonu tylko w obsługiwanym zakresie numeracji. Dodanie informacji z prośbą o wprowadzenie poprawnego numeru telefonu.
 
 **ZRZUTY EKRANU:**
 Brak
