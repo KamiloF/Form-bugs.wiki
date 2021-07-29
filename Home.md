@@ -10,7 +10,7 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 2. [Nieprawidłowa treść komunikatu informacyjnego przy polu “PESEL” formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Nieprawidłowa-treść-komunikatu-informacyjnego-przy-polu-“PESEL”-formularza)
 3. [Brak limitu znaków pola "E mail"](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-limitu-znaków-pola-"E-mail")
 4. [Brak walidacji pola "Imię"](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-walidacji-pola-"Imię")
-5. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
+5. [Możliwość dodawania spacji do pól formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Możliwość-dodawania-spacji-do-pól-formularza)
 6. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 7. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 8. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
