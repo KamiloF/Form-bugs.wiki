@@ -34,12 +34,14 @@ Data urodzenia: 2021-07-01
 
 **AKTUALNY REZULTAT:**
 Brak walidacji pól: Imię, Nazwisko.
-W pola: Imię, Nazwisko, można wpisać znaki specjalne, cyfry albo tylko jeden znak.
+W pola: Imię, Nazwisko, można wpisać znaki specjalne nie będące częścią nazwiska, cyfry albo tylko jeden znak.
+Brak informacji o minimalnej/maksymalnej liczbie znaków do wpisania.
 Wpisanie imienia składającego się z 1000 znaków lub więcej w pole formularza "Imię" powoduje błąd aplikacji (500 Internal Server Error).
 Wpisanie nazwiska składającego się z 513 znaków lub więcej w pole formularza "Nazwisko" powoduje błąd aplikacji (500 Internal Server Error).
 
 **OCZEKIWANY REZULTAT:**
-Dodanie walidacji pól: Imię, Nazwisko. W przypadku wpisania imienia składającego się ze zbyt dużej lub zbyt małej ilości znaków, pod polem pojawia się komunikat informujący, że wpisane imię jest zbyt długie lub zbyt krótkie oraz informacja o minimalnej oraz maksymalnej dozwolonej ilości znaków dla tego pola.
+Dodanie walidacji pól: Imię, Nazwisko, uwzględniając możliwość wystąpienia nazwisk typu: O'Hara, Ptaszyn-Wróblewski, Sip Sipowicz. 
+Dodanie limitu minimalnej/maksymalnej ilości znaków jakie można wpisać w pola: Imię, Nazwisko oraz wyświetlenie informacji o minimalnej oraz maksymalnej dozwolonej ilości znaków dla tego pola.
 
 **ZRZUTY EKRANU:**
 Brak
