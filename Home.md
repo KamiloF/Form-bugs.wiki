@@ -6,7 +6,7 @@ https://app.bluealert.pl/ba/form/formularz-testowy
 1. [Ikona kalendarza w polu “Data urodzenia” bez możliwości kliknięcia](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Ikona-kalendarza-w-polu-“Data-urodzenia”-bez-możliwości-kliknięcia)
 2. [Nieprawidłowa treść komunikatu informacyjnego przy polu “PESEL” formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Nieprawidłowa-treść-komunikatu-informacyjnego-przy-polu-“PESEL”-formularza)
 3. [Brak limitu znaków pola "E mail"](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-limitu-znaków-pola-"E-mail")
-4. [Brak walidacji pola "Imię" Błąd aplikacji przy imienia składającego się z 1000 znaków i więcej](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-walidacji-pola-"Imię"---Błąd-aplikacji-przy-imienia-składającego-się-z-1000-znaków-i-więcej)
+4. [Brak walidacji pola "Imię"](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-walidacji-pola-"Imię")
 5. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 6. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 7. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
