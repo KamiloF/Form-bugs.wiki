@@ -44,6 +44,7 @@ Dodanie sprawdzania zawartości pola "Numer i seria dowodu osobistego" pod wzgl�
 Dodanie automatycznego usuwania spacji przed jak i po wpisywanej wartości w polu numer telefonu.
 
 **ZRZUTY EKRANU:**
-Brak
+
+"Spacje w polach formularza":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/3b3600cded623bd5810a203c2e1626b5e5b78253/images/Spacje%20w%20polach%20formularza.JPG
 
 **UWAGI:**
