@@ -1,5 +1,5 @@
 **TYTUŁ:**
-Tytuł sekcji ze zgodami użytkownika niezgodny z tytułem przy kroku 2 paska postępu
+Tytuły sekcji 2 oraz 3 niezgodne z tytułami przy pasku postępu
 
 ***
 
@@ -24,16 +24,20 @@ Brak
 2. Wypełnij pola formularza (Dana testowe)
 3. Kliknij przycisk “Dalej”
 4. Przyjrzyj się tytułowi sekcji ze zgodami użytkownika oraz tytułowi przy kroku 2 paska postępu
+5. Kliknij przycisk “Dalej”
+6. Przyjrzyj się tytułowi sekcji z podsumowaniem danych oraz tytułowi przy kroku 3 paska postępu
 
 **AKTUALNY REZULTAT:**
-Tytuł sekcji ze zgodami użytkownika niezgodny z tytułem przy kroku 2 paska postępu.
+Tytuły sekcji ze zgodami użytkownika oraz z podsumowaniem danych niezgodne z tytułami przy pasku postępu.
 
 **OCZEKIWANY REZULTAT:**
-Tytuł sekcji ze zgodami użytkownika zgodny z tytułem przy kroku 2 paska postępu
+Tytuły sekcji ze zgodami użytkownika oraz z podsumowaniem danych zgodne z tytułami przy pasku postępu.
 
 **ZRZUTY EKRANU:**
 
 "Tytuł sekcji ze zgodami użytkownika":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/f83c6f1dd3c9a5d9937993aa6aa7976db044fabd/images/Tytu%C5%82%20sekcji%20ze%20zgodami%20u%C5%BCytkownika.JPG
+
+"Tytuł sekcji z podsumowaniem danych.JPG":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/a2a9d2ac7da9c2407fee49337fc3afb432a1396a/images/Tytu%C5%82%20sekcji%20z%20podsumowaniem%20danych.JPG
 
 **UWAGI:**
 Brak
