@@ -1,5 +1,5 @@
 **TYTUŁ:**
-Brak walidacji pola "E mail"
+Brak limitu znaków pola "E mail"
 
 ***
 
