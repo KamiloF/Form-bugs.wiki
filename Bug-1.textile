@@ -14,15 +14,23 @@ P4
 S5
 
 **WARUNEK WSTĘPNY:**
+Otwarta stron z formularzem
 
 **DANE TESTOWE:**
+Brak
 
 **KROKI:**
+1. Przejdź na stronę formularza https://app.bluealert.pl/ba/form/formularz-testowy
+2. Najedź kursorem myszy na ikonę ze znakiem zapytania znajdującą się po prawej stronie pola "PESEL"
 
 **AKTUALNY REZULTAT:**
+Wyświetla się okienko z komunikatem informacyjnym "Numer i serię dowodu osobistego znajdziesz na odwrocie dowody osobistego"
 
 **OCZEKIWANY REZULTAT:**
+Wyświetla się okienko z komunikatem informacyjnym "Numer PESEL znajdziesz na odwrocie dowody osobistego"
 
 **ZRZUTY EKRANU:**
+Brak
 
 **UWAGI:**
+Brak
