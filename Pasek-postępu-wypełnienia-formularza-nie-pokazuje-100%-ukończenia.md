@@ -33,7 +33,7 @@ Pasek postępu wypełnienia formularza nie odzwierciedla aktualnego postępu uko
 Pasek postępu wypełnienia formularza odzwierciedla aktualne postęp ukończenia wypełnienia formularza oraz pokazuje 100% ukończenia przy podsumowaniu.
 
 **ZRZUTY EKRANU:**
-![Progress bar step 1.JPG](images/Progress bar step 1.JPG)
+[[/images/Progress bar step 1.JPG|ALT TEXT]]
 
 **UWAGI:**
 Brak
