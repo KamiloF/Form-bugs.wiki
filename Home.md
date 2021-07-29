@@ -11,7 +11,7 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 3. [Brak limitu znaków pola "E mail"](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-limitu-znaków-pola-"E-mail")
 4. [Brak walidacji pola "Imię"](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-walidacji-pola-"Imię")
 5. [Możliwość dodawania spacji do pól formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Możliwość-dodawania-spacji-do-pól-formularza)
-6. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
+6. [Brak podpowiedzi o formacie wprowadzanych danych w polach formularza (placeholder)](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-podpowiedzi-o-formacie-wprowadzanych-danych-w-polach-formularza-(placeholder))
 7. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 8. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 9. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
