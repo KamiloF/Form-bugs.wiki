@@ -15,7 +15,7 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 7. [Brak walidacji między polami "Data urodzenia" oraz PESEL](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-walidacji-między-polami-"Data-urodzenia"-oraz-PESEL)
 8. [Brak sprawdzania poprawności numeru telefonu w formularzu](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-sprawdzania-poprawności-numeru-telefonu-w-formularzu)
 9. [Pasek postępu wypełnienia formularza nie pokazuje 100% ukończenia](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Pasek-postępu-wypełnienia-formularza-nie-pokazuje-100%25-ukończenia)
-10. [Tytuły sekcji 2 oraz 3 niezgodne z tytułami przy pasku postępu literówki](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Tytuły-sekcji-2-oraz-3-niezgodne-z-tytułami-przy-pasku-postępu---literówki)
+10. [Tytuły sekcji 2 oraz 3 niezgodne z tytułami przy pasku postępu oraz literówki](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Tytuły-sekcji-2-oraz-3-niezgodne-z-tytułami-przy-pasku-postępu-oraz-literówki)
 11. [Brak oznaczenia wymagalności zaznaczenia pierwszej zgody](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-oznaczenia-wymagalności-zaznaczenia-pierwszej-zgody)
 12. [Lorem ipsum zamiast prawidłowej treści zgód formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Lorem-ipsum-zamiast-prawidłowej-treści-zgód-formularza)
 13. [Brak możliwości powrotu do poprzedniej sekcji formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-możliwości-powrotu-do-poprzedniej-sekcji-formularza)
