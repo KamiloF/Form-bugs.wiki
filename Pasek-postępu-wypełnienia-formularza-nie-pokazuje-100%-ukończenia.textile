@@ -20,7 +20,7 @@ Otwarta strona z formularzem
 Brak
 
 **KROKI:**
-1. Przejdź na stronę formularza https://app.bluealert.pl/ba/form/formularz-testowy
+1. Przejdź na stronę formularza "Formularz testowy":https://app.bluealert.pl/ba/form/formularz-testowy
 2. Wypełnij pola formularza (Dana testowe)
 3. Kliknij przycisk “Dalej” i obserwuj pasek postępu wypełnienia formularza na górze strony
 4. Zaznacz checkbox przy pierwszej i drugiej zgodzie
