@@ -1,1 +1,1 @@
-[[BUG 1][BUG 1]]
+[[exampkle][BUG 1]]
