@@ -30,7 +30,7 @@ Nie wyświetla się okienko kalendarza
 Wyświetla się okienko kalendarza tak samo jak przy kliknięciu w samo pole "Data urodzenia"
 
 **ZRZUTY EKRANU:**
-Brak
+"Ikona kalendarza":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/3b3600cded623bd5810a203c2e1626b5e5b78253/images/Ikona%20kalendarza.JPG
 
 **UWAGI:**
 Użytkownik pierwsze co zrobi to prawdopodobnie kliknie w ikonę kalendarza.
