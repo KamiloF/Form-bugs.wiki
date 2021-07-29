@@ -1,0 +1,49 @@
+**TYTUŁ:**
+Podziękowanie za złożenie wniosku w nieodpowiednim miejscu, wprowadza chaos w stylistyce podsumowania danych formularza
+
+***
+
+**ŚRODOWISKO:**
+System Windows 10 Pro
+Przeglądarka Opera Wersja:77.0.4054.277
+
+**PRIORYTET:**
+P4
+
+**WAŻNOŚĆ:**
+S5
+
+**WARUNEK WSTĘPNY:**
+Otwarta strona z formularzem na sekcji 3 "Podsumowanie danych"
+
+**DANE TESTOWE:**
+<pre>
+Imię: Zenek
+Nazwisko: Ogórek
+E-mail: sa@wp.pl
+Telefon: 500500500
+Pesel: 55050304369
+Numer i seria dowodu osobistego: YJV305233
+Data urodzenia: 2021-07-01
+</pre>
+
+**KROKI:**
+1. Przejdź na stronę formularza "Formularz testowy":https://app.bluealert.pl/ba/form/formularz-testowy
+2. Wypełnij pola formularza (Dana testowe)
+3. Kliknij przycisk "Dalej"
+4. Zaznacz zgodę pierwszą i drugą
+5. Kliknij przycisk "Dalej"
+6. Przyjrzyj się tekstowi "Dziekujemy za złożenie wniosku"
+
+**AKTUALNY REZULTAT:**
+Ad. 6. Tekst "Dziekujemy za złożenie wniosku" zawiera literówkę. Znajduje się on w miejscu, gdzie we wcześniejszych sekcjach formularza są tytuły sekcji, co powoduje nieestetyczny i niespójny wygląd.
+
+**OCZEKIWANY REZULTAT:**
+Ad. 6. Tekst "Dziękujemy za złożenie wniosku" znajduje się w innym miejscu niż tytuły poprzednich sekcji formularza.
+
+**ZRZUTY EKRANU:**
+
+"Podziękowanie za złożenie wniosku":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/a2a9d2ac7da9c2407fee49337fc3afb432a1396a/images/Tytu%C5%82%20sekcji%203.JPG
+
+**UWAGI:**
+Tekst "Dziękujemy za złożenie wniosku" wyglądałby korzystniej wyśrodkowany pomiędzy paskiem postępu, a sekcją z podsumowaniem danych. Do uzgodnienia z osobą decyzyjną.
