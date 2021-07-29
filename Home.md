@@ -16,7 +16,7 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 8. [Brak sprawdzania poprawności numeru telefonu w formularzu](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-sprawdzania-poprawności-numeru-telefonu-w-formularzu)
 9. [Pasek postępu wypełnienia formularza nie pokazuje 100% ukończenia](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Pasek-postępu-wypełnienia-formularza-nie-pokazuje-100%25-ukończenia)
 10. [Tytuł sekcji ze zgodami użytkownika niezgodny z tytułem przy kroku 2 paska postępu](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Tytuł-sekcji-ze-zgodami-użytkownika-niezgodny-z-tytułem-przy-kroku-2-paska-postępu)
-11. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
+11. [Brak oznaczenia wymagalności zaznaczenia pierwszej zgody](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-oznaczenia-wymagalności-zaznaczenia-pierwszej-zgody)
 12. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 13. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 14. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
