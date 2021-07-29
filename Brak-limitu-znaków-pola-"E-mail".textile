@@ -17,6 +17,7 @@ S5
 Otwarta strona z formularzem oraz pola formularza wypełnione (Dane testowe)
 
 **DANE TESTOWE:**
+<pre>
 Imię: Zenek
 Nazwisko: Ogórek
 E-mail: sdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsghsdfghsdfdfgsdfghsdfgdfghsghsgfghghghgfhgfhfg@wp.pl
@@ -24,6 +25,7 @@ Telefon: 500500500
 Pesel: 59021635371
 Numer i seria dowodu osobistego: YJV305233
 Data urodzenia: 2021-07-01
+</pre>
 
 **KROKI:**
 1. Przejdź na stronę formularza https://app.bluealert.pl/ba/form/formularz-testowy
