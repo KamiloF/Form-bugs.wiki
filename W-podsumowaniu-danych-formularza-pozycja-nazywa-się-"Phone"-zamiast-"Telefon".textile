@@ -42,7 +42,8 @@ Ad. 6. Anglojęzyczna nazwa pozycji "Phone".
 Ad. 6. Nazwa pozycji powinna być taka sama jak w pierwszej sekcji formularza czyli "Telefon".
 
 **ZRZUTY EKRANU:**
-Brak
+
+"Phone zamiast Telefon":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/d07e0b821a0ca13d5b3b5c1610aae9a5d017e75c/images/Phone%20zamiast%20Telefon.JPG
 
 **UWAGI:**
 Brak
