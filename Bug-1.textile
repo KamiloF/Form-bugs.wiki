@@ -14,7 +14,7 @@ P4
 S5
 
 **WARUNEK WSTĘPNY:**
-Otwarta stron z formularzem
+Otwarta strona z formularzem
 
 **DANE TESTOWE:**
 Brak
