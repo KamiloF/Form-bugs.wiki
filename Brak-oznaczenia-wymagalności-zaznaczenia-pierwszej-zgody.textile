@@ -42,7 +42,8 @@ Ad. 4. Brak oznaczenia gwiazdką jak przy zgodzie drugiej
 Ad. 4. Zgoda pierwsza oznaczona gwiazdką tak samo jak zgoda druga.
 
 **ZRZUTY EKRANU:**
-Brak
+
+"Wymagalność pierwszej zgody - brak gwiazdki":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/600d1bba8ab353e587067459d39574944877a58d/images/Wymagalno%C5%9B%C4%87%20pierwszej%20zgody%20-%20brak%20gwiazdki.jpg
 
 **UWAGI:**
 Mało intuicyjne oznaczenie zgód za pomocą gwiazdki między checkboxem, a tekstem. 
