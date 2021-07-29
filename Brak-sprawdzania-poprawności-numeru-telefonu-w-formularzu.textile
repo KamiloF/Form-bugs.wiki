@@ -28,7 +28,7 @@ Data urodzenia: 2021-07-01
 </pre>
 
 **KROKI:**
-1. Przejdź na stronę formularza https://app.bluealert.pl/ba/form/formularz-testowy
+1. Przejdź na stronę formularza "Formularz testowy":https://app.bluealert.pl/ba/form/formularz-testowy
 2. Wypełnij pola formularza (Dana testowe)
 
 **AKTUALNY REZULTAT:**
