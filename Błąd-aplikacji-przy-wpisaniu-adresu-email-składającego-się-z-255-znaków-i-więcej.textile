@@ -41,4 +41,4 @@ Dodanie walidacji pola "E-mail". Pod polem E-mail pojawia się komunikat informu
 Brak
 
 **UWAGI:**
-Treść komunikatu do uzgodnienia z osobą decyzyjną.
+Treść komunikatu oraz limit długości do uzgodnienia z osobą decyzyjną.
