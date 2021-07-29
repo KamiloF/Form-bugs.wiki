@@ -17,7 +17,7 @@ S5
 Otwarta strona z formularzem oraz pola formularza wypełnione (Dane testowe)
 
 **DANE TESTOWE:**
-Imię: {<spacja>Zenek<spacja>; Zenek<spacja>; <spacja>Zenek;<spacja>Ze<spacja>nek<spacja>; <spacja>Z<spacja>e<spacja>n<spacja>e<spacja>k<spacja>;}
+Imię: {(spacja)Zenek<spacja>; Zenek<spacja>; <spacja>Zenek;<spacja>Ze<spacja>nek<spacja>; <spacja>Z<spacja>e<spacja>n<spacja>e<spacja>k<spacja>;}
 Nazwisko: {<spacja>Ogórek<spacja>; Ogórek<spacja>; <spacja>Ogórek; <spacja>Og<spacja>órek<spacja>; <spacja>O<spacja>g<spacja>ó<spacja>r<spacja>e<spacja>k<spacja>;}
 E-mail: sa@wp.pl
 Telefon: {<spacja>500500500<spacja>; 500500500<spacja>; <spacja>500500500;}
