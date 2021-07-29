@@ -1,0 +1,46 @@
+**TYTUŁ:**
+Lorem ipsum zamiast prawidłowej treści zgód formularza
+
+***
+
+**ŚRODOWISKO:**
+System Windows 10 Pro
+Przeglądarka Opera Wersja:77.0.4054.277
+
+**PRIORYTET:**
+P4
+
+**WAŻNOŚĆ:**
+S5
+
+**WARUNEK WSTĘPNY:**
+Otwarta strona z formularzem na sekcji 2 “Zgody użytkownika”
+
+**DANE TESTOWE:**
+<pre>
+Imię: Zenek
+Nazwisko: Ogórek
+E-mail: sa@wp.pl
+Telefon: 500500500
+Pesel: 55050304369
+Numer i seria dowodu osobistego: YJV305233
+Data urodzenia: 2021-07-01
+</pre>
+
+**KROKI:**
+1. Przejdź na stronę formularza "Formularz testowy":https://app.bluealert.pl/ba/form/formularz-testowy
+2. Wypełnij pola formularza (Dana testowe)
+3. Kliknij przycisk “Dalej”
+4. Przyjrzyj się treściom zgód użytkownika
+
+**AKTUALNY REZULTAT:**
+Ad. 4. Lorem ipsum zamiast prawidłowej treści zgód formularza.
+
+**OCZEKIWANY REZULTAT:**
+Ad. 4. Dodana prawidłowa treść zgód formularza.
+
+**ZRZUTY EKRANU:**
+Brak
+
+**UWAGI:**
+Brak
