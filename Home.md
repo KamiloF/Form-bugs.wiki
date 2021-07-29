@@ -21,3 +21,6 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 13. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 14. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 15. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
+
+UWAGI:
+Dostęp do bazy danych, gdzie zapisywane są informację przesłane formularzem pozwoliłby między innymi na sprawdzenie czy usuwane są puste spacje dodane do pól formularza.
