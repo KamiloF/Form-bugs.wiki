@@ -33,4 +33,4 @@ Wyświetla się okienko kalendarza tak samo jak przy kliknięciu w samo pole "Da
 Brak
 
 **UWAGI:**
-Brak
+Użytkownik pierwsze co zrobi to prawdopodobnie kliknie w ikonę kalendarza.
