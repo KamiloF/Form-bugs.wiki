@@ -1,0 +1,50 @@
+**TYTUŁ:**
+Kolor czcionki 3 zgody w 2 sekcji formularza nie wraca do pierwotnego koloru po odznaczeniu checkboxa
+
+***
+
+**ŚRODOWISKO:**
+System Windows 10 Pro
+Przeglądarka Opera Wersja:77.0.4054.277
+Przeglądarka Chrome Wersja 92.0.4515.107
+Przeglądarka Firefox Wersja 90.0.2 (64 bity)
+
+**PRIORYTET:**
+P4
+
+**WAŻNOŚĆ:**
+S5
+
+**WARUNEK WSTĘPNY:**
+Otwarta strona z formularzem na sekcji 2 “Zgody użytkownika”
+
+**DANE TESTOWE:**
+<pre>
+Imię: Zenek
+Nazwisko: Ogórek
+E-mail: sa@wp.pl
+Telefon: 500500500
+Pesel: 55050304369
+Numer i seria dowodu osobistego: YJV305233
+Data urodzenia: 2021-07-01
+</pre>
+
+**KROKI:**
+1. Przejdź na stronę formularza "Formularz testowy":https://app.bluealert.pl/ba/form/formularz-testowy
+2. Wypełnij pola formularza (Dana testowe)
+3. Kliknij przycisk “Dalej”
+4. Przyjrzyj się kolorowi czcionki 3 zgody
+5. Zaznacz checkbox przy 3 zgodzi i obserwuj kolor jej czcionki
+6. Odznacz chceckbox przy 3 zgodzie i obserwuj kolor jej czcionki
+
+**AKTUALNY REZULTAT:**
+Ad. 6. Kolor czcionki pozostaje zielony.
+
+**OCZEKIWANY REZULTAT:**
+Ad. 6. Kolor czcionki wraca do koloru pierwotnego tak jak ma to miejsce przy 1 i 2 zgodzie.
+
+**ZRZUTY EKRANU:**
+Brak
+
+**UWAGI:**
+Brak
