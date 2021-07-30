@@ -1,0 +1,37 @@
+**TYTUŁ:**
+Znikające tytuły kroków pod paskiem postępu formularza
+
+***
+
+**ŚRODOWISKO:**
+System Windows 10 Pro
+Przeglądarka Opera Wersja:77.0.4054.277
+
+**PRIORYTET:**
+P4
+
+**WAŻNOŚĆ:**
+S5
+
+**WARUNEK WSTĘPNY:**
+Otwarta strona z formularzem na sekcji 1
+
+**DANE TESTOWE:**
+Brak
+
+**KROKI:**
+1. Przejdź na stronę formularza "Formularz testowy":https://app.bluealert.pl/ba/form/formularz-testowy
+2. Ustaw szerokość okna przeglądarki na 992px
+3. Zmniejsz szerokość okna przeglądarki do 991px jednocześnie obserwując tytuły przy krokach 1, 2 i 3 pod paskiem postępu
+
+**AKTUALNY REZULTAT:**
+Ad. 3. Tytuły kroków pod paskiem postępu znikają. Nie są wyświetlane od szerokości okna przeglądarki 991px i niżej.
+
+**OCZEKIWANY REZULTAT:**
+Ad. 3. Tytuły kroków pod paskiem postępu są widoczne niezależnie od rozdzielczości.
+
+**ZRZUTY EKRANU:**
+Brak
+
+**UWAGI:**
+Brak
