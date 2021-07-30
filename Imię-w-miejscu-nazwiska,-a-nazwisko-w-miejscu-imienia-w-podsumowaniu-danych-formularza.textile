@@ -8,10 +8,10 @@ System Windows 10 Pro
 Przeglądarka Opera Wersja:77.0.4054.277
 
 **PRIORYTET:**
-P4
+P2
 
 **WAŻNOŚĆ:**
-S5
+S4
 
 **WARUNEK WSTĘPNY:**
 Otwarta strona z formularzem na sekcji 2 "Zgody użytkownika"
