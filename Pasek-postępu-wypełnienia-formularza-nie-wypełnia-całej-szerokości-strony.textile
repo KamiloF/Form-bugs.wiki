@@ -1,0 +1,37 @@
+**TYTUŁ:**
+Pasek postępu wypełnienia formularza nie wypełnia całej szerokości strony
+
+***
+
+**ŚRODOWISKO:**
+System Windows 10 Pro
+Przeglądarka Opera Wersja:77.0.4054.277
+
+**PRIORYTET:**
+P4
+
+**WAŻNOŚĆ:**
+S5
+
+**WARUNEK WSTĘPNY:**
+Otwarta strona z formularzem na sekcji 1
+
+**DANE TESTOWE:**
+Brak
+
+**KROKI:**
+1. Przejdź na stronę formularza "Formularz testowy":https://app.bluealert.pl/ba/form/formularz-testowy
+2. Ustaw szerokość okna przeglądarki na 767px
+3. Zwiększ szerokość okna przeglądarki do 768px jednocześnie obserwując położenie i szerokość paska postępu u góry strony
+
+**AKTUALNY REZULTAT:**
+Ad. 3. Pasek postępu wypełnienia formularza nie wypełnia całej szerokości strony oraz jest przyciągnięty do lewej strony strony w zakresie od 768px do 1008px szerokości okna przeglądarki.
+
+**OCZEKIWANY REZULTAT:**
+Ad. 3. Pasek postępu wypełnienia formularza wypełnia całą szerokość okna przeglądarki w zakresie 768px do 1008px szerokości.
+
+**ZRZUTY EKRANU:**
+Brak
+
+**UWAGI:**
+Brak
