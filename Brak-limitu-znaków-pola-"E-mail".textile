@@ -11,7 +11,7 @@ Przeglądarka Opera Wersja:77.0.4054.277
 P4
 
 **WAŻNOŚĆ:**
-S5
+S4
 
 **WARUNEK WSTĘPNY:**
 Otwarta strona z formularzem
