@@ -36,4 +36,4 @@ Ad. 3. Pasek postępu wypełnienia formularza wypełnia całą szerokość okna 
 Brak
 
 **UWAGI:**
-Brak
+Korzystano ze strony "HOW BIG IS MY BROWSER":http://howbigismybrowser.com w celu określenia szerokości okna przeglądarki.
