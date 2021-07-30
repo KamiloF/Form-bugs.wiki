@@ -27,7 +27,7 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 19. [Brak pozycji “Data urodzenia” w podsumowaniu formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-pozycji-"Data-urodzenia"-w-podsumowaniu-formularza)
 20. [Znikające tytuły kroków pod paskiem postępu formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Znikające-tytuły-kroków-pod-paskiem-postępu-formularza)
 20. [Pasek postępu wypełnienia formularza nie wypełnia całej szerokości strony](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Pasek-postępu-wypełnienia-formularza-nie-wypełnia-całej-szerokości-strony)
-20. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
+20. [Kolor czcionki 3 zgody w 2 sekcji formularza nie wraca do pierwotnego koloru po odznaczeniu checkboxa](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Kolor-czcionki-3-zgody-w-2-sekcji-formularza-nie-wraca-do-pierwotnego-koloru-po-odznaczeniu-checkboxa)
 20. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 20. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 
