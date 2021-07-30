@@ -7,6 +7,7 @@ Lorem ipsum zamiast prawidłowej treści zgód formularza
 System Windows 10 Pro
 Przeglądarka Opera Wersja:77.0.4054.277
 Przeglądarka Chrome Wersja 92.0.4515.107
+Przeglądarka Firefox Wersja 90.0.2 (64 bity)
 
 **PRIORYTET:**
 P1
