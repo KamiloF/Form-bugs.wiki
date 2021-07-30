@@ -8,7 +8,7 @@ System Windows 10 Pro
 Przeglądarka Opera Wersja:77.0.4054.277
 
 **PRIORYTET:**
-P4
+P3
 
 **WAŻNOŚĆ:**
 S5
