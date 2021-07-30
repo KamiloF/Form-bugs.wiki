@@ -26,7 +26,7 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 18. [Brak wartości w pozycji “Numer i serial dowodu osobistego” oraz literówka](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-wartości-w-pozycji-"Numer-i-serial-dowodu-osobistego"-oraz-literówka)
 19. [Brak pozycji “Data urodzenia” w podsumowaniu formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brak-pozycji-"Data-urodzenia"-w-podsumowaniu-formularza)
 20. [Znikające tytuły kroków pod paskiem postępu formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Znikające-tytuły-kroków-pod-paskiem-postępu-formularza)
-20. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
+20. [Pasek postępu wypełnienia formularza nie wypełnia całej szerokości strony](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Pasek-postępu-wypełnienia-formularza-nie-wypełnia-całej-szerokości-strony)
 20. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 20. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
 20. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
