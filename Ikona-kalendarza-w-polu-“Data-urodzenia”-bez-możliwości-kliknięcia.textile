@@ -13,7 +13,7 @@ Przeglądarka Firefox Wersja 90.0.2 (64 bity)
 P4
 
 **WAŻNOŚĆ:**
-S5
+S4
 
 **WARUNEK WSTĘPNY:**
 Otwarta strona z formularzem
