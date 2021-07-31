@@ -5,6 +5,9 @@ Brakujące nagłówki bezpieczeństwa
 System Windows 10 Pro
 Przeglądarka Opera Wersja:77.0.4054.277
 
+**WERSJA APLIKACJI**
+Brak
+
 **AKTUALNY RESULTAT**
 Przeprowadzono skan formularza za pomocą skanera "Pentest-Tools":https://pentest-tools.com/website-vulnerability-scanning/website-scanner#
 Raport skanowania wykazał brakujące nagłówki bezpieczeństwa:
