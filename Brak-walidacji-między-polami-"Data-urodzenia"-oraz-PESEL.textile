@@ -9,6 +9,9 @@ Przeglądarka Opera Wersja:77.0.4054.277
 Przeglądarka Chrome Wersja 92.0.4515.107
 Przeglądarka Firefox Wersja 90.0.2 (64 bity)
 
+**WERSJA APLIKACJI**
+Brak
+
 **PRIORYTET:**
 P3
 
