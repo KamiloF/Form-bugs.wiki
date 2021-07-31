@@ -34,7 +34,7 @@ Brak błędów w zakładce "Console"
 
 **ZRZUTY EKRANU:**
 
-[Console error](https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/4b543a5e3c9089888594b85e14df4c5177b4ac17/images/Console%20error.JPG)
+"Console error":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/4b543a5e3c9089888594b85e14df4c5177b4ac17/images/Console%20error.JPG
 
 **UWAGI:**
 Brak
