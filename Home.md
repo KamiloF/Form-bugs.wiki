@@ -30,7 +30,3 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 20. [Kolor czcionki 3 zgody w 2 sekcji formularza nie wraca do pierwotnego koloru po odznaczeniu checkboxa](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Kolor-czcionki-3-zgody-w-2-sekcji-formularza-nie-wraca-do-pierwotnego-koloru-po-odznaczeniu-checkboxa)
 20. [Brakujące nagłówki bezpieczeństwa](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brakujące-nagłówki-bezpieczeństwa)
 20. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
-
-UWAGI:
-Dostęp do bazy danych, gdzie zapisywane są informację przesłane formularzem pozwoliłby między innymi na sprawdzenie:
-- czy jest możliwość zapisania duplikatu np. numeru PESEL
