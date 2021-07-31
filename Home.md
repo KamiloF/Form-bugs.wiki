@@ -31,4 +31,4 @@ Dane testowe podane w nawiasach klamrowych {} są tablicą/zbiorem danych oddzie
 20. [Brakujące nagłówki bezpieczeństwa](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Brakujące-nagłówki-bezpieczeństwa)
 20. [Żartobliwy komunikat ukryty w sekcji 2 formularza](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Żartobliwy-komunikat-ukryty-w-sekcji-2-formularza)
 20. [Błąd w zakładce Console w DevTools](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Błąd-w-zakładce-Console-w-DevTools)
-20. [Bug 5](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Bug-5)
+20. [Możliwość wysłania niepoprawnego adresu e mail za pomocą CURL](https://github.com/KamiloF/Cloud-Services---Form-bugs/wiki/Możliwość-wysłania-niepoprawnego-adresu-e-mail-za-pomocą-CURL)
