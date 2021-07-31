@@ -1,0 +1,19 @@
+**TYTUŁ:**
+Brakujące nagłówki bezpieczeństwa
+
+**ŚRODOWISKO:**
+System Windows 10 Pro
+Przeglądarka Opera Wersja:77.0.4054.277
+
+**AKTUALNY RESULTAT**
+Przeprowadzono skan formularza za pomocą skanera "Pentest-Tools":https://pentest-tools.com/website-vulnerability-scanning/website-scanner#
+Raport skanowania wykazał brakujące nagłówki bezpieczeństwa:
+- Strict-Transport-Security
+- Content-Security-Policy
+- X-Frame-Options
+- X-XSS-Protection
+- X-Content-Type-Options
+- Referrer-Policy
+
+Raport skanu dostępny jest tutaj:
+"Report":https://github.com/KamiloF/Cloud-Services---Form-bugs/blob/408cc6abf6f2471a82711769899756bc5b938a58/reports/scan_report.pdf
