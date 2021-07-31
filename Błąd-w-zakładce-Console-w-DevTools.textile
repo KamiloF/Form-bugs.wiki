@@ -1,5 +1,5 @@
 **TYTUŁ:**
-Nieprawidłowa treść komunikatu informacyjnego przy polu "PESEL" formularza
+Błąd w zakładce Console w DevTools
 
 ***
 
